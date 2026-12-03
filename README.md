@@ -1,6 +1,3 @@
-## City Council Office of Financial Analysis (COFA)
-Welcome to the GitHub page for COFA!
-
 ![](cofa_long.jpeg)
 
 ### Repositories
@@ -11,10 +8,6 @@ Welcome to the GitHub page for COFA!
 | [data-analysis](https://github.com/Adrian-COFA/data-analysis) | Documentation and code files for data analysis |
 | [forecast-methods](https://github.com/Adrian-COFA/forecast-methods) | Forecasting Projects - Code and Documentation |
 | [DevOps-Start](https://github.com/Adrian-COFA/DevOps-Start) | Intro to GitHub project management |
-
-#### Owner
-Adrian Reuschel, Legislative Budget Analyst COFA
-
 
 
 <!--
